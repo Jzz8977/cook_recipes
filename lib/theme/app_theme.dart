@@ -132,7 +132,7 @@ class AppTheme {
         color: AppColors.textLight,
       ),
     ),
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       color: AppColors.surfaceLight,
       elevation: 2,
       shadowColor: AppColors.shadow,
@@ -228,7 +228,7 @@ class AppTheme {
         color: AppColors.textLight,
       ),
     ),
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       color: AppColors.surfaceDark,
       elevation: 4,
       shadowColor: Colors.black54,
